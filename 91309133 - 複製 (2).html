@@ -1,0 +1,274 @@
+<!DOCTYPE html> <p>班級：進修四技企業管理系2A 91309133</p>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>韓流巨頭：四大娛樂企業策略分析</title>
+    <style>
+        :root {
+            --hybe: #dcb000;
+            --jyp: #2980b9;
+            --sm: #a29bfe;
+            --yg: #2d3436;
+            --main-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+            background-color: var(--main-bg);
+            margin: 0;
+            line-height: 1.7;
+            color: #2d3436;
+        }
+
+        /* 導覽列 */
+        nav {
+            background-color: #ffffff;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #636e72;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+            padding: 8px 12px;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: #eee;
+            color: #000;
+        }
+
+        /* 容器與分頁邏輯 */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .section {
+            display: none;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            animation: fadeIn 0.6s ease;
+        }
+
+        .section:target { display: block; }
+        #home:not(:has(~ .section:target)) { display: block; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 圖片預留位置樣式 */
+        .image-placeholder {
+            width: 100%;
+            height: 300px;
+            background-color: #f0f0f0;
+            border: 2px dashed #ccc;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .image-placeholder img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-label {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0,0,0,0.5);
+            color: white;
+            padding: 5px 10px;
+            font-size: 0.8em;
+            border-radius: 5px;
+        }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; align-items: start; }
+        
+        .tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .content-card {
+            background: #fdfdfd;
+            border-left: 5px solid #ddd;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .reflection-box {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#home">🏠 首頁導覽</a>
+    <a href="#hybe">HYBE</a>
+    <a href="#jyp">JYP</a>
+    <a href="#sm">SM</a>
+    <a href="#yg">YG</a>
+    <a href="#reflection">💡 學習心得</a>
+</nav>
+
+<div class="container">
+
+    <div id="home" class="section">
+        <h1 style="text-align: center;">韓國娛樂四大巨頭：全球化戰略分析</h1>
+        
+        <div class="image-placeholder">
+            <img src="YOUR_IMAGE_URL_HERE" alt="K-POP BIG 4 STRATEGY">
+            <div class="image-label">圖片位置: K-POP BIG 4 STRATEGY</div>
+        </div>
+
+        <p style="text-align: center; color: #636e72;">本網頁深入探討引領 K-Pop 潮流的四大經紀公司，解析其核心精神、經營模式與未來發展。</p>
+    </div>
+
+    <div id="hybe" class="section">
+        <span class="tag" style="background: var(--hybe);">平台經濟</span>
+        <h1 style="color: var(--hybe);">HYBE：資本與內容的整合帝國</h1>
+        
+        <div class="image-placeholder">
+            <img src="YOUR_IMAGE_URL_HERE" alt="HYBE Insight / Weverse">
+            <div class="image-label">圖片位置: HYBE Insight / Weverse</div>
+        </div>
+
+        <div class="grid">
+            <div class="content-card" style="border-color: var(--hybe);">
+                <h3>💎 核心精神 & 經營理念</h3>
+                <ul>
+                    <li><strong>核心策略：</strong> 資本整合與平台經濟。</li>
+                    <li><strong>理念：</strong> 透過併購與 Weverse 生態系建立，轉型為全球平台型企業。</li>
+                </ul>
+            </div>
+            <div>
+                <h3>🌿 永續發展願景</h3>
+                <p>將「粉絲經濟」價值最大化，利用數位技術實現娛樂產業的轉型與穩定獲利。</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="jyp" class="section">
+        <span class="tag" style="background: var(--jyp);">人才培育</span>
+        <h1 style="color: var(--jyp);">JYP：在地化與人性化先驅</h1>
+        
+        <div class="image-placeholder">
+            <img src="YOUR_IMAGE_URL_HERE" alt="JYP">
+            <div class="image-label">圖片位置: JYP</div>
+        </div>
+
+        <div class="grid">
+            <div class="content-card" style="border-color: var(--jyp);">
+                <h3>💎 核心精神 & 經營理念</h3>
+                <ul>
+                    <li><strong>核心策略：</strong> 在地化製作培育人才。</li>
+                    <li><strong>理念：</strong> 強調藝人專業能力與「人性品格」。</li>
+                </ul>
+            </div>
+            <div>
+                <h3>🌿 永續發展願景</h3>
+                <p>關注藝人身心健康，追求長期穩定的人才經營而非短期暴利。</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="sm" class="section">
+        <span class="tag" style="background: var(--sm);">元宇宙技術</span>
+        <h1 style="color: var(--sm);">SM：文化技術與未來科技</h1>
+        
+        <div class="image-placeholder">
+            <img src="YOUR_IMAGE_URL_HERE" alt="SM">
+            <div class="image-label">圖片位置: SM</div>
+        </div>
+
+        <div class="grid">
+            <div class="content-card" style="border-color: var(--sm);">
+                <h3>💎 核心精神 & 經營理念</h3>
+                <ul>
+                    <li><strong>核心策略：</strong> 文化技術 (CT) 與元宇宙概念。</li>
+                    <li><strong>理念：</strong> 結合 AI 與虛擬世界，突破現實限制。</li>
+                </ul>
+            </div>
+            <div>
+                <h3>🌿 永續發展願景</h3>
+                <p>透過 SMCU 建立跨團體的敘事宇宙，強化粉絲凝聚力。</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="yg" class="section">
+        <span class="tag" style="background: var(--yg);">品牌化經營</span>
+        <h1 style="color: var(--yg);">YG：潮流指標與高端品牌</h1>
+        
+        <div class="image-placeholder">
+            <img src="YOUR_IMAGE_URL_HERE" alt="YG">
+            <div class="image-label">圖片位置: YG</div>
+        </div>
+
+        <div class="grid">
+            <div class="content-card" style="border-color: var(--yg);">
+                <h3>💎 核心精神 & 經營理念</h3>
+                <ul>
+                    <li><strong>核心策略：</strong> 藝術家品牌化與高端形象。</li>
+                    <li><strong>理念：</strong> 將藝人塑造成全球潮流指標。</li>
+                </ul>
+            </div>
+            <div>
+                <h3>🌿 永續發展願景</h3>
+                <p>透過獨特的音樂風格與精品化行銷，維持無可取代的品牌價值。</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="reflection" class="section">
+        <h1>💡 學習心得</h1>
+        <div class="reflection-box">
+            <p>透過本次對韓國娛樂產業四大巨頭（HYBE、JYP、SM、YG）的學習，我對娛樂產業不再只停留在「明星與作品」的表層，而是更深入理解其背後完整且高度商業化的經營模式。四家公司雖同屬娛樂產業，卻各自發展出截然不同的核心策略，展現出多元且具前瞻性的國際布局。</p>
+            <p><strong>HYBE</strong> 以資本整合與平台經濟為核心，成功將娛樂公司升級為科技平台；<strong>JYP</strong> 強調在地化製作與人才品格經營；<strong>SM</strong> 以文化技術與元宇宙開拓未來可能；<strong>YG</strong> 則專注於藝人品牌化與全球潮流指標。</p>
+            <p style="font-weight: bold; margin-top: 20px; border-top: 1px solid #ccc; padding-top: 15px;">
+                整體而言，這次學習讓我體認到娛樂產業是高度策略化的，結合了品牌、科技與永續思維。這也提醒我在未來不論身處哪個產業，找到清楚的定位與核心價值，才是能長期發展的關鍵。
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<footer style="text-align: center; color: #999; margin: 40px 0; font-size: 0.8em;">
+    © 2025 娛樂產業研究分析報告
+</footer>
+
+</body>
+</html>
